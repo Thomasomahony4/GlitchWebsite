@@ -1,0 +1,31 @@
+<tr id="year{{@index}}">
+  <td>
+    {{title}}
+  </td>
+  <td>
+    {{Country_of_Origin}}
+  </td>
+  <td>
+    {{Year}}
+  </td>
+  <td>
+    {{Races_Won}}
+  </td>
+  <td>
+    {{World_Driver_Champions}}
+  </td>
+  <td>
+    {{World_Constructor_Champions}}
+  </td>
+  <td class="center aligned">
+    <button class="ui icon button" title="Edit year" id="showEdit{{@index}}">
+    <i class="ui pencil icon"></i>
+</button>
+  </td>
+  <td class="center aligned">
+    <a href="/team/{{teamId}}/deleteyear/{{id}}" 
+	   class="ui icon button"  title="Delete year">
+      <i class="ui trash icon"></i>
+    </a>
+  </td>
+</tr>

@@ -1,0 +1,44 @@
+<section class="ui left aligned middle aligned segment" style="border-width: 5px; border-color:#ff1801;">
+
+  <h2>Formula 1 App Dashboard</h2>
+
+  {{#unless teams}}
+    <h3 class="ui message">
+      Start adding your teams!
+    </h3>
+  {{/unless}}
+  <div class="ui centered cards">
+    {{#each teams}}
+      <div class="ui card">
+        <div class="image">
+          <img src="{{picture}}">
+        </div>
+        <div class="content">
+          <a class="header">{{uppercase title}}</a>
+          <p>
+            <i class="music icon"></i>
+            {{#if years}}
+              Total years: {{years.length}}
+            {{else}}
+              Empty team!
+            {{/if}}
+
+            {{#if date}}
+              <br>
+              <i class="calendar alternate outline icon"></i>
+              Created on <i>{{formatDate date}}</i>
+            {{/if}}
+          </p>
+        </div>
+        <div class="extra content">
+          <a href="/team/{{id}}" class="ui icon button">
+            <i class="icon folder open"></i>
+          </a>
+          <a href="/dashboard/deleteteam/{{id}}" class="ui icon button">
+            <i class="icon trash"></i>
+          </a>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+</section>

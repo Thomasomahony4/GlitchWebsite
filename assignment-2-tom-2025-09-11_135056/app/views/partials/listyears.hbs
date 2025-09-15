@@ -1,0 +1,42 @@
+{{#if years}}
+
+  <table class="ui striped table" style="border-width: 5px; border-color:#ff1801;">
+    <thead>
+      <tr>
+        <th class="six wide">title</th>
+        <th class="six wide">Country_of_Origin</th>
+        <th class="six wide">Year</th>
+        <th class="six wide">Races_Won</th>
+        <th class="six wide">World_Driver_Champions</th>
+        <th class="six wide">World_Constructor_Champions</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      {{#each years}}
+      
+        {{> listOneYear teamId=../id}}
+        {{> edityear teamId=../id}}
+      
+     <script>
+      document.querySelector("#showEdit{{@index}}").addEventListener ('click', () => {
+            document.querySelector("#year{{@index}}").style.display = "none";
+            document.querySelector("#edit{{@index}}").style.display = "table-row";
+       })
+      document.querySelector("#hideEdit{{@index}}").addEventListener ('click', () => {
+            document.querySelector("#year{{@index}}").style.display = "table-row";
+            document.querySelector("#edit{{@index}}").style.display = "none";
+       })
+</script>
+                
+      {{/each}}
+    
+    </tbody>
+  </table>
+
+{{else}}
+  <h3 class="ui message">
+    Empty team!
+  </h3>
+
+{{/if}}

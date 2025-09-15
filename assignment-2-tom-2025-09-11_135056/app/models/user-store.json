@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "firstName": "homer",
+      "lastName": "simpson",
+      "email": "homer@simpson.com",
+      "password": "secret",
+      "id": "3ad52697-6d98-4d80-8273-084de55a86c0"
+    },
+    {
+      "firstName": "tester",
+      "lastName": "testing",
+      "email": "test@testing.com",
+      "password": "Tester@1",
+      "id": "410fb348-2a59-4982-ae73-f6e55ebf3f92"
+    },
+    {
+      "firstName": "test",
+      "lastName": "test",
+      "email": "test@test.com",
+      "password": "Tester@1",
+      "id": "cc273d72-4dcf-48df-b11c-fd0f2e906e2d",
+      "picture": "http://res.cloudinary.com/dzkfzseko/image/upload/v1713345095/wh252jahnydx069uwp8h.jpg"
+    },
+    {
+      "firstName": "testing",
+      "lastName": "tester",
+      "email": "test@testing.com",
+      "password": "Tester@1",
+      "id": "692d6d04-946f-4fe8-b094-a01b3e210db9",
+      "picture": "http://res.cloudinary.com/dzkfzseko/image/upload/v1713441942/nda25ehxtxyflhxtud86.jpg"
+    },
+    {
+      "firstName": "Brenda",
+      "lastName": "Mullally",
+      "email": "bm@wit.ie",
+      "password": "brendamullallY1",
+      "id": "28aaa9dd-c37f-4579-8c37-7d27ec52dd4c",
+      "picture": "http://res.cloudinary.com/dzkfzseko/image/upload/v1713951445/mj5y3maab1n7y4murep1.png"
+    }
+  ]
+}

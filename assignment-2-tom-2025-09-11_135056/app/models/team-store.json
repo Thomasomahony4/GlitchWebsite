@@ -1,0 +1,279 @@
+{
+  "teamCollection": [
+    {
+      "id": "0",
+      "title": "Ferrari",
+      "Country_of_Origin": "Italy",
+      "years": [
+        {
+          "yearId": "15",
+          "title": "Ferrari",
+          "Country_of_Origin": "Italy",
+          "Year": "1950",
+          "Races_Won": "4",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "title": "Maserati",
+      "Country_of_Origin": "Italy",
+      "years": [
+        {
+          "yearId": "16",
+          "title": "Maserati",
+          "Country_of_Origin": "Italy",
+          "Year": "1951",
+          "Races_Won": "3",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Cooper Car Company",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "17",
+          "title": "Cooper Car Company",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "1950",
+          "Races_Won": "0",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "British Racing Motors",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "18",
+          "title": "British Racing Motors",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "1951",
+          "Races_Won": "0",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Vanwall",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "19",
+          "title": "Vanwall",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "1954",
+          "Races_Won": "0",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Mercedes",
+      "Country_of_Origin": "Germany",
+      "years": [
+        {
+          "yearId": "20",
+          "title": "Mercedes",
+          "Country_of_Origin": "Germany",
+          "Year": "1954",
+          "Races_Won": "4",
+          "World_Driver_Champions": "Yes",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Lotus",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "21",
+          "title": "Lotus",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "1958",
+          "Races_Won": "0",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Brabham",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "22",
+          "title": "Brabham",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "1962",
+          "Races_Won": "0",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "McLaren",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "23",
+          "title": "McLaren",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "1963",
+          "Races_Won": "0",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Maltra",
+      "Country_of_Origin": "France",
+      "years": [
+        {
+          "yearId": "24",
+          "title": "Maltra",
+          "Country_of_Origin": "France",
+          "Year": "1968",
+          "Races_Won": "3",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Tyrrell",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "25",
+          "title": "Tyrrell",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "1968",
+          "Races_Won": "0",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Williams",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "26",
+          "title": "Williams",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "1979",
+          "Races_Won": "1",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Benetton",
+      "Country_of_Origin": "Italy",
+      "years": [
+        {
+          "yearId": "27",
+          "title": "Benetton",
+          "Country_of_Origin": "Italy",
+          "Year": "1986",
+          "Races_Won": "1",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "RedBull",
+      "Country_of_Origin": "Austria",
+      "years": [
+        {
+          "yearId": "28",
+          "title": "RedBull",
+          "Country_of_Origin": "Austria",
+          "Year": "2005",
+          "Races_Won": "0",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Brawn GP",
+      "Country_of_Origin": "United Kingdom",
+      "years": [
+        {
+          "yearId": "29",
+          "title": "Brawn GP",
+          "Country_of_Origin": "United Kingdom",
+          "Year": "2009",
+          "Races_Won": "8",
+          "World_Driver_Champions": "Yes",
+          "World_Constructor_Champions": "Yes"
+        }
+      ]
+    },
+    {
+      "id": "ed6efc17-5428-4bcf-8228-49b5e3fb8210",
+      "userid": "410fb348-2a59-4982-ae73-f6e55ebf3f92",
+      "title": "mclaren",
+      "years": [],
+      "date": "2024-04-18T12:07:49.366Z",
+      "picture": "http://res.cloudinary.com/dzkfzseko/image/upload/v1713442069/mgca1e3mvsdyczuo3r0e.jpg"
+    },
+    {
+      "id": "c13e5000-c87f-4adf-92ab-ee806a5d2911",
+      "userid": "3ad52697-6d98-4d80-8273-084de55a86c0",
+      "title": "test",
+      "years": [
+        {
+          "yearId": "426dc360-c610-4f8e-8d12-5d1be83ba548",
+          "title": "test",
+          "Country_of_Origin": "testing",
+          "Year": "2024",
+          "Races_Won": "10",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "No"
+        },
+        {
+          "yearId": "7943228a-765a-4f6d-b38c-85a1d95094e1",
+          "title": "ferrari",
+          "Country_of_Origin": "Italy",
+          "Year": "1951",
+          "Races_Won": "10",
+          "World_Driver_Champions": "No",
+          "World_Constructor_Champions": "yes"
+        }
+      ],
+      "date": "2024-04-24T09:07:38.823Z",
+      "picture": "http://res.cloudinary.com/dzkfzseko/image/upload/v1713949659/mbm7i9qjcmuyaourcyfs.jpg"
+    }
+  ]
+}

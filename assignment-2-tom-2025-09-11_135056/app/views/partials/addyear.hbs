@@ -1,0 +1,35 @@
+<form class="ui stacked segment form" action="/team/{{id}}/addyear" method="POST">
+  <div class="six fields">
+    <div class="field">
+      <label>Title</label>
+      <input type="text" name="title" autofocus required title = "Please include a valid Title"
+	  placeholder="Title">
+    </div>
+    <div class="field">
+      <label>Country of Origin</label>
+      <input type="text" name="Country_of_Origin" required title = "Please include a valid Country of Origin"
+	  placeholder="Country of Origin"  >
+    </div>
+    <div class="field">
+    <label>Year</label>
+      <input type="text" name="Year" autofocus required title = "Please include a valid Year"
+	  placeholder="Year">
+    </div>
+    <div class="field">
+      <label>Races Won</label>
+      <input type="text" name="Races_Won" required title = "Please include a valid number"
+	  placeholder="Races Won"  >
+    </div>
+    <div class="field">
+  <label>World Driver Champions</label>
+      <input type="text" name="World_Driver_Champions" autofocus required title = "Please add 'Yes' or 'No'"
+	  placeholder="World Driver Champions">
+    </div>
+    <div class="field">
+      <label>World Constructor Champions</label>
+      <input type="text" name="World_Constructor_Champions" required title = "Please add 'Yes' or 'No'"
+	  placeholder="World Constructor Champions"  >
+    </div>
+  </div>
+  <button class="ui blue submit button">Add Year</button>
+</form>

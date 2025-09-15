@@ -1,0 +1,13 @@
+{
+  "info": {
+    "appTitle": "Formula 1 History App",
+    "version": 2,
+    "creators": [
+      {
+        "name": "Thomas O'Mahony",
+        "role": "Web Developer"
+      }
+    ],
+    "location": "Waterford"
+  } 
+}

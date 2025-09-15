@@ -1,0 +1,54 @@
+{{> menu}}
+
+<section class="ui center aligned middle aligned segment" style="border-width: 5px; border-color:#ff1801;">
+  <h2 class="ui header">
+  Welcome to the Formula 1 App, {{fullname}}!
+</h2>
+    <p>
+      This app will allow users to view all the teams who have won a world driver<br>
+      or world constructor championship since the creation of fourmula one in 1950.
+    </p>
+  
+    <img src="data:image/png;base64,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" class="ui centered image">
+ 
+  <div class="ui four statistics" style="margin-top: 1em;">
+    
+    <div class="statistic">
+      <div class="value">
+        <i class="car icon"></i> 
+      </div>
+      <div class="label">
+        App Title: <br>
+        {{info.appTitle}}
+      </div>
+    </div>
+    
+    <div class="statistic">
+      <div class="value">
+        <i class="code branch icon"></i> 
+      </div>
+      <div class="label">
+        App Version: <br>
+        Version {{info.version}}
+      </div>
+    </div>    
+    <div class="statistic">
+      <div class="value">
+        <i class="map pin icon"></i> 
+      </div>
+      <div class="label">
+        Made in: <br>
+        {{info.location}}
+      </div>
+    </div>    
+    <div class="statistic">
+      <div class="value">
+        <i class="user icon"></i> 
+      </div>
+      <div class="label">
+        Created by: <br>
+        {{info.creators.0.name}}
+      </div>
+    </div> 
+  </div>
+</section>

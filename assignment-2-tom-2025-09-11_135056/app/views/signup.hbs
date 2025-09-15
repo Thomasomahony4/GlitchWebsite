@@ -1,0 +1,38 @@
+{{> welcomemenu id="signup"}}
+
+<form class="ui stacked segment form" action="/register" method="POST" enctype="multipart/form-data">
+  <h3 class="ui header">Register</h3>
+  <div class="two fields">
+    <div class="field">
+      <label for="firstName">First Name</label>
+      <input placeholder="First Name" type="text"  name="firstName" autofocus required>
+    </div>
+    <div class="field">
+      <label for="lastName">Last Name</label>
+      <input placeholder="Last Name" type="text"  name="lastName" required>
+    </div>
+  </div>
+  <div class="field">
+      <label>Profile Picture</label>
+      <input placeholder="Image" type="file" name="picture" required>
+    </div>
+  <div class="field">
+    <label for="email">Email</label>
+    <input placeholder="Email" type="email" name="email" required>
+    <div id="messageEmail">
+  <h3>Email must be valid</h3>
+</div>
+  </div>
+  <div class="field">
+    <label for="password">Password</label>
+    <input type="password" name="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" required>
+    <div id="messagePassword">
+  <h3>Password must contain the following:</h3>
+  <p id="letter" class="invalid">- A <b>lowercase</b> letter</p>
+  <p id="capital" class="invalid">- A <b>capital (uppercase)</b> letter</p>
+  <p id="number" class="invalid">- A <b>number</b></p>
+  <p id="length" class="invalid">- Minimum <b>8 characters</b></p>
+</div>
+  </div>
+  <button class="ui blue submit button">Submit</button>
+</form>
